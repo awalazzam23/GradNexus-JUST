@@ -1,5 +1,6 @@
 
 # Case: Graduation Program
+* Can have only one coordinator
 
 ### Data: Graduation Program Details
 * Program university id. (auto)

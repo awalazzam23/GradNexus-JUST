@@ -1,0 +1,37 @@
+{
+    "folder-color.pathColors": [
+        {
+            "folderPath": "GradNexus\\Documents\\",
+            "color": "foldercolorizer.color_87afd7"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - File storage\\",
+            "color": "foldercolorizer.color_d7af87"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Social\\",
+            "color": "foldercolorizer.color_5fff87"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Special\\",
+            "color": "foldercolorizer.color_ff5fd7"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Presentables\\",
+            "color": "foldercolorizer.color_ffaf5f"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Basic",
+            "color": "foldercolorizer.color_d7ffff"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Productivity\\",
+            "color": "foldercolorizer.color_87ff5f"
+        },
+        {
+            "folderPath": "GradNexus\\Documents\\Subsystems\\Group - Basic\\",
+            "color": "foldercolorizer.color_ffff00"
+        }
+    ],
+    "folder-customization.folders": []
+}
